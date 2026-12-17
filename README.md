@@ -1,5 +1,9 @@
 # Sarkari Seva Sahayak
 
+**[Try the live demo](https://embeddathon2.onrender.com/)**
+
+We use **FAISS** to store Param 2 embeddings in two indexes and search both for services that match your question. The app filters results by location and ranks them together by similarity.
+
 **Ask in your own language. Open the government service you need. Zero generated answer tokens.**
 
 A farmer in Andhra Pradesh looking for seeds may have no reason to know the name *D-Krishi*. Searching for “farming” can lead to crop insurance, an agriculture department homepage, or a general information portal. The person needs the seed distribution page.
