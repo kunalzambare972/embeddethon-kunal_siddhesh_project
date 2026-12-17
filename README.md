@@ -2,7 +2,6 @@
 
 **[Try the live demo](https://embeddathon2.onrender.com/)**
 
-We use **FAISS** to store Param 2 embeddings in two indexes and search both for services that match your question. The app filters results by location and ranks them together by similarity.
 
 **Ask in your own language. Open the government service you need. Zero generated answer tokens.**
 
@@ -16,6 +15,8 @@ Sarkari Seva Sahayak turns a question into a ranked list of existing service lin
 > First result → [D-Krishi, Andhra Pradesh seed distribution](https://eseed.ap.gov.in) · Checked · 0.888 similarity
 
 **Token use.** A typical search makes one call to [BharatGen Param 2 Embedding](https://bharatgen.com/models/text/param-2-embedding/). It processes the question as input tokens and returns a vector. The app generates **no answer tokens**. It performs matching locally and displays stored titles, URLs and optional navigation tips. Embedding calls still require connectivity and may consume API quota.
+We use **FAISS** to store Param 2 embeddings in two indexes and search both for services that match your question. The app filters results by location and ranks them together by similarity.
+
 
 [Run locally](#run-locally) · [22-language evaluation](#22-language-evaluation) · [Every model call](#every-model-call) · [Data and verification](#data-and-verification)
 
