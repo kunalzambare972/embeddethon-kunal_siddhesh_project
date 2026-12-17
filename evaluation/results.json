@@ -1,0 +1,860 @@
+{
+  "started_utc": "2026-12-17T13:27:45.518983+00:00",
+  "cases": [
+    {
+      "language": "Assamese",
+      "region": "AS",
+      "query": "মই কৃষক হিচাপে নাম পঞ্জীয়ন কৰি কৃষক আইডি পাব বিচাৰোঁ।",
+      "expected": "Assam Farmer Registry",
+      "expected_url": "https://asfr.agristack.gov.in",
+      "rank": 2,
+      "results": [
+        {
+          "en": "Agri Stack Portal",
+          "url": "https://agristack.gov.in",
+          "score": 0.870650583523523,
+          "verified": true
+        },
+        {
+          "en": "Assam Farmer Registry",
+          "url": "https://asfr.agristack.gov.in",
+          "score": 0.8338928257768559,
+          "verified": true
+        },
+        {
+          "en": "Farmer Connect Portal",
+          "url": "https://farmerconnect.apeda.gov.in",
+          "score": 0.7076133203340054,
+          "verified": true
+        },
+        {
+          "en": "Integrated Land Records Management System, Assam",
+          "url": "https://ilrms.assam.gov.in",
+          "score": 0.6861515590210844,
+          "verified": true
+        },
+        {
+          "en": "Directorate of Land Records, Assam",
+          "url": "https://dlrs.assam.gov.in",
+          "score": 0.6645651608924965,
+          "verified": true
+        },
+        {
+          "en": "PM-Kisan instalment status",
+          "url": "https://pmkisan.gov.in/BeneficiaryStatus_New.aspx",
+          "score": 0.6625596465947231,
+          "verified": true
+        },
+        {
+          "en": "Village house ownership card (SVAMITVA)",
+          "url": "https://svamitva.nic.in/",
+          "score": 0.6528331889724078,
+          "verified": true
+        }
+      ],
+      "keyword_top": "Find your name in the voter list"
+    },
+    {
+      "language": "Bengali",
+      "region": "WB",
+      "query": "অনলাইনে প্রতারণার শিকার হয়েছি, কোথায় অভিযোগ করব?",
+      "expected": "Report online fraud or cyber crime",
+      "expected_url": "https://cybercrime.gov.in/",
+      "rank": 1,
+      "results": [
+        {
+          "en": "Report online fraud or cyber crime",
+          "url": "https://cybercrime.gov.in/",
+          "score": 0.8387729194583399,
+          "verified": true
+        },
+        {
+          "en": "Cybercrime Reporting Portal",
+          "url": "https://cybercrime.gov.in",
+          "score": 0.7915696820218918,
+          "verified": false
+        },
+        {
+          "en": "Cyber Police Portal",
+          "url": "https://cyberpolice.nic.in",
+          "score": 0.7759796679608929,
+          "verified": true
+        },
+        {
+          "en": "National Cyber Crime Reporting Portal",
+          "url": "https://cybervolunteer.mha.gov.in",
+          "score": 0.7720545402776642,
+          "verified": false
+        },
+        {
+          "en": "Cyber Crime Wing, West Bengal",
+          "url": "https://cybercrimewing.wb.gov.in",
+          "score": 0.7431062957481616,
+          "verified": true
+        },
+        {
+          "en": "Indian Cybercrime Coordination Centre (I4C)",
+          "url": "https://i4c.mha.gov.in",
+          "score": 0.7368450985080949,
+          "verified": true
+        },
+        {
+          "en": "Lokpal Online-Digital Platform for Management of Complaints",
+          "url": "https://lokpalonline.gov.in",
+          "score": 0.7017110288118908,
+          "verified": false
+        }
+      ],
+      "keyword_top": "Report online fraud or cyber crime"
+    },
+    {
+      "language": "Bodo",
+      "region": "AS",
+      "query": "आं आधार कार्ड डाउनल'ड खालामनो लुबैयो।",
+      "expected": "Download Aadhaar",
+      "expected_url": "https://myaadhaar.uidai.gov.in/genricDownloadAadhaar/en",
+      "rank": 1,
+      "results": [
+        {
+          "en": "Download Aadhaar",
+          "url": "https://myaadhaar.uidai.gov.in/genricDownloadAadhaar/en",
+          "score": 0.9115996179537825,
+          "verified": true
+        },
+        {
+          "en": "Online System for Applying ID Card",
+          "url": "https://validation.mha.gov.in",
+          "score": 0.7104690932880823,
+          "verified": false
+        },
+        {
+          "en": "MyAadhaar Portal",
+          "url": "https://myaadhaar.uidai.gov.in",
+          "score": 0.7084848609312383,
+          "verified": true
+        },
+        {
+          "en": "Aadhaar Good Governance Portal",
+          "url": "https://swik.meity.gov.in",
+          "score": 0.7002598433352942,
+          "verified": true
+        },
+        {
+          "en": "Link PAN with Aadhaar",
+          "url": "https://eportal.incometax.gov.in/iec/foservices/#/pre-login/bl-link-aadhaar",
+          "score": 0.6897951841025861,
+          "verified": true
+        },
+        {
+          "en": "Get an instant e-PAN",
+          "url": "https://eportal.incometax.gov.in/iec/foservices/#/pre-login/instant-e-pan",
+          "score": 0.6791776511912228,
+          "verified": true
+        },
+        {
+          "en": "Book Aadhaar centre appointment (mobile number, fingerprint update)",
+          "url": "https://bookappointment.uidai.gov.in/",
+          "score": 0.6746570513918876,
+          "verified": true
+        }
+      ],
+      "keyword_top": "Download Aadhaar"
+    },
+    {
+      "language": "Dogri",
+      "region": "JK",
+      "query": "मिगी जम्मू दा बिजली दा बिल भरना ऐ।",
+      "expected": "Pay electricity bill (Jammu)",
+      "expected_url": "https://www.jpdcl.co.in/",
+      "rank": 1,
+      "results": [
+        {
+          "en": "Pay electricity bill (Jammu)",
+          "url": "https://www.jpdcl.co.in/",
+          "score": 0.8782512738305037,
+          "verified": true
+        }
+      ],
+      "keyword_top": "Pay electricity bill (Jammu)"
+    },
+    {
+      "language": "Gujarati",
+      "region": "GJ",
+      "query": "મારી જમીનનો રેકોર્ડ ઑનલાઇન ક્યાં જોઈ શકું?",
+      "expected": "Land records (Gujarat)",
+      "expected_url": "https://anyror.gujarat.gov.in/",
+      "rank": 1,
+      "results": [
+        {
+          "en": "Land records (Gujarat)",
+          "url": "https://anyror.gujarat.gov.in/",
+          "score": 0.8255584891554152,
+          "verified": true
+        },
+        {
+          "en": "Bharat Rannbhoomi Darshan",
+          "url": "https://bharatrannbhoomidarshan.gov.in",
+          "score": 0.8011094737013811,
+          "verified": false
+        },
+        {
+          "en": "Settlement Commissioner and Director of Land Records, Gujarat",
+          "url": "https://landrecords.gujarat.gov.in",
+          "score": 0.7747618659687191,
+          "verified": false
+        },
+        {
+          "en": "Svamitva Scheme",
+          "url": "https://svamitva.nic.in",
+          "score": 0.7734653432144215,
+          "verified": false
+        },
+        {
+          "en": "National geospatial Knowledge-based land Survey of urban Habitations (NAKSHA)",
+          "url": "https://naksha.dolr.gov.in",
+          "score": 0.7560361403238075,
+          "verified": false
+        },
+        {
+          "en": "Land Acquisition Portal",
+          "url": "https://bhoomirashi.gov.in",
+          "score": 0.7512559647418782,
+          "verified": false
+        },
+        {
+          "en": "District Court Devbhumi Dwarka - Gujarat",
+          "url": "https://devbhumidwarka.dcourts.gov.in",
+          "score": 0.7506383187388312,
+          "verified": true
+        }
+      ],
+      "keyword_top": "Land records (Gujarat)"
+    },
+    {
+      "language": "Hindi",
+      "region": "UP",
+      "query": "मेरे आधार कार्ड पर पुराना पता है, इसे कैसे बदलूँ?",
+      "expected": "Change address in Aadhaar",
+      "expected_url": "https://myaadhaar.uidai.gov.in/",
+      "rank": 1,
+      "results": [
+        {
+          "en": "Change address in Aadhaar",
+          "url": "https://myaadhaar.uidai.gov.in/",
+          "score": 0.8323554534598933,
+          "verified": true
+        }
+      ],
+      "keyword_top": "Download Aadhaar"
+    },
+    {
+      "language": "Kannada",
+      "region": "KA/Bengaluru",
+      "query": "ಬೆಂಗಳೂರಿನಲ್ಲಿ ನನ್ನ ಮನೆಯ ನೀರಿನ ಬಿಲ್ ಪಾವತಿಸಬೇಕು.",
+      "expected": "Pay water bill (Bengaluru)",
+      "expected_url": "https://bwsajala.karnataka.gov.in/bwssb_onlinepg/quickpay.aspx",
+      "rank": 1,
+      "results": [
+        {
+          "en": "Pay water bill (Bengaluru)",
+          "url": "https://bwsajala.karnataka.gov.in/bwssb_onlinepg/quickpay.aspx",
+          "score": 0.8767148347275756,
+          "verified": true
+        },
+        {
+          "en": "Pay property tax (Bengaluru)",
+          "url": "https://bbmptax.karnataka.gov.in/",
+          "score": 0.7669832676531639,
+          "verified": true
+        },
+        {
+          "en": "Pay electricity bill (Bengaluru, BESCOM)",
+          "url": "https://bescom.karnataka.gov.in/178/online-bill-payment/en",
+          "score": 0.760465617302151,
+          "verified": true
+        },
+        {
+          "en": "Bangalore Water Supply and Sewerage Board",
+          "url": "https://bwsajala.karnataka.gov.in",
+          "score": 0.7487633765599773,
+          "verified": true
+        },
+        {
+          "en": "BBMP Property Tax System, Karnataka",
+          "url": "https://bbmptax.karnataka.gov.in",
+          "score": 0.7088992402293068,
+          "verified": true
+        },
+        {
+          "en": "Bruhat Bengaluru Mahanagara Palike, Bengaluru",
+          "url": "https://bbmp.gov.in",
+          "score": 0.6575564656776385,
+          "verified": false
+        },
+        {
+          "en": "Pay electricity bill (North Karnataka, HESCOM)",
+          "url": "https://hescom.karnataka.gov.in/69/online-electricity-bill-payment/kn",
+          "score": 0.649361754964414,
+          "verified": true
+        }
+      ],
+      "keyword_top": "Pay water bill (Bengaluru)"
+    },
+    {
+      "language": "Kashmiri",
+      "region": "JK",
+      "query": "مےٚ چھُ پاسپورٹ خٲطرٕ درخواست دِیُن۔",
+      "expected": "Apply for a passport",
+      "expected_url": "https://services1.passportindia.gov.in/forms/registration",
+      "rank": 1,
+      "results": [
+        {
+          "en": "Apply for a passport",
+          "url": "https://services1.passportindia.gov.in/forms/registration",
+          "score": 0.8993475101004856,
+          "verified": true
+        },
+        {
+          "en": "Passport Seva Portal",
+          "url": "https://passportindia.gov.in",
+          "score": 0.8128272869025044,
+          "verified": true
+        },
+        {
+          "en": "Apply for driving licence",
+          "url": "https://sarathi.parivahan.gov.in/sarathiservice/stateSelection.do",
+          "score": 0.6893404636910406,
+          "verified": true
+        },
+        {
+          "en": "Police clearance certificate",
+          "url": "https://www.passportindia.gov.in/psp/ApplyPCC",
+          "score": 0.6729781094379453,
+          "verified": true
+        },
+        {
+          "en": "Get an instant e-PAN",
+          "url": "https://eportal.incometax.gov.in/iec/foservices/#/pre-login/instant-e-pan",
+          "score": 0.6689702732759076,
+          "verified": true
+        },
+        {
+          "en": "Apply for learner's licence",
+          "url": "https://parivahan.gov.in/en/content/learners-license",
+          "score": 0.6555931319351256,
+          "verified": true
+        },
+        {
+          "en": "Register as a new voter",
+          "url": "https://voters.eci.gov.in/signup",
+          "score": 0.6342168932793345,
+          "verified": true
+        }
+      ],
+      "keyword_top": null
+    },
+    {
+      "language": "Konkani",
+      "region": "GA",
+      "query": "म्हाका गोंयचें विजेचें बील भरपाचें आसा.",
+      "expected": "Pay electricity bill (Goa)",
+      "expected_url": "https://www.goaelectricity.gov.in/pay-online/",
+      "rank": 1,
+      "results": [
+        {
+          "en": "Pay electricity bill (Goa)",
+          "url": "https://www.goaelectricity.gov.in/pay-online/",
+          "score": 0.850982628444633,
+          "verified": true
+        },
+        {
+          "en": "Electricity (Power) Department, Goa",
+          "url": "https://www.goaelectricity.gov.in",
+          "score": 0.7167478625933597,
+          "verified": true
+        },
+        {
+          "en": "Pay village house tax (gram panchayat)",
+          "url": "https://samarthpanchayat.gov.in/",
+          "score": 0.6338478116681845,
+          "verified": true
+        },
+        {
+          "en": "Log in to file GST return",
+          "url": "https://services.gst.gov.in/services/login",
+          "score": 0.6318345464790425,
+          "verified": true
+        },
+        {
+          "en": "Free gas connection (PM Ujjwala)",
+          "url": "https://www.pmuy.gov.in/",
+          "score": 0.6147266858111139,
+          "verified": true
+        },
+        {
+          "en": "Pay traffic fine (e-challan)",
+          "url": "https://echallan.parivahan.gov.in/index/accused-challan",
+          "score": 0.6109948790181823,
+          "verified": true
+        }
+      ],
+      "keyword_top": null
+    },
+    {
+      "language": "Maithili",
+      "region": "BR",
+      "query": "हमरा अपन नाम मतदाता सूचीमे देखबाक अछि।",
+      "expected": "Find your name in the voter list",
+      "expected_url": "https://electoralsearch.eci.gov.in/",
+      "rank": 1,
+      "results": [
+        {
+          "en": "Find your name in the voter list",
+          "url": "https://electoralsearch.eci.gov.in/",
+          "score": 0.8646456926828611,
+          "verified": true
+        },
+        {
+          "en": "Correct voter ID details",
+          "url": "https://voters.eci.gov.in/login",
+          "score": 0.7097045991051081,
+          "verified": true
+        },
+        {
+          "en": "Register as a new voter",
+          "url": "https://voters.eci.gov.in/signup",
+          "score": 0.6871742507739786,
+          "verified": true
+        },
+        {
+          "en": "State Election Commission (SEC), Bihar",
+          "url": "https://sec.bihar.gov.in",
+          "score": 0.6544616590700993,
+          "verified": true
+        },
+        {
+          "en": "Central Selection Board of Constable, Patna, Bihar",
+          "url": "https://csbc.bihar.gov.in",
+          "score": 0.651035690283529,
+          "verified": false
+        }
+      ],
+      "keyword_top": "Transfer vehicle ownership (RC)"
+    },
+    {
+      "language": "Malayalam",
+      "region": "KL",
+      "query": "എന്റെ വീടിന്റെ കെട്ടിട നികുതി ഓൺലൈനായി അടയ്ക്കണം.",
+      "expected": "Pay property tax (Kerala)",
+      "expected_url": "https://ksmart.lsgkerala.gov.in/ui/property-tax/quick-pay-tax/citizen",
+      "rank": 1,
+      "results": [
+        {
+          "en": "Pay property tax (Kerala)",
+          "url": "https://ksmart.lsgkerala.gov.in/ui/property-tax/quick-pay-tax/citizen",
+          "score": 0.8027790660658917,
+          "verified": true
+        },
+        {
+          "en": "Pay village house tax (gram panchayat)",
+          "url": "https://samarthpanchayat.gov.in/",
+          "score": 0.8003538222694827,
+          "verified": true
+        },
+        {
+          "en": "File income tax return",
+          "url": "https://eportal.incometax.gov.in/iec/foservices/#/login",
+          "score": 0.7027709376928314,
+          "verified": true
+        }
+      ],
+      "keyword_top": "Pay village house tax (gram panchayat)"
+    },
+    {
+      "language": "Manipuri",
+      "region": "MN",
+      "query": "ꯑꯩꯍꯥꯛꯅꯥ ꯇ꯭ꯔꯦꯟ ꯇꯤꯀꯦꯠ ꯕꯨꯛ ꯇꯧꯅꯤꯡꯏ꯫",
+      "expected": "Book a train ticket",
+      "expected_url": "https://www.irctc.co.in/nget/train-search",
+      "rank": 1,
+      "results": [
+        {
+          "en": "Book a train ticket",
+          "url": "https://www.irctc.co.in/nget/train-search",
+          "score": 0.6726146501884381,
+          "verified": true
+        },
+        {
+          "en": "Pay traffic fine (e-challan)",
+          "url": "https://echallan.parivahan.gov.in/index/accused-challan",
+          "score": 0.6560182472782164,
+          "verified": true
+        },
+        {
+          "en": "Get an instant e-PAN",
+          "url": "https://eportal.incometax.gov.in/iec/foservices/#/pre-login/instant-e-pan",
+          "score": 0.6439902636911469,
+          "verified": true
+        }
+      ],
+      "keyword_top": null
+    },
+    {
+      "language": "Marathi",
+      "region": "MH",
+      "query": "माझ्या शेताचा सातबारा उतारा कुठे मिळेल?",
+      "expected": "7/12 land record (Maharashtra)",
+      "expected_url": "https://bhulekh.mahabhumi.gov.in/",
+      "rank": 1,
+      "results": [
+        {
+          "en": "7/12 land record (Maharashtra)",
+          "url": "https://bhulekh.mahabhumi.gov.in/",
+          "score": 0.6537939187631684,
+          "verified": true
+        }
+      ],
+      "keyword_top": "7/12 land record (Maharashtra)"
+    },
+    {
+      "language": "Nepali",
+      "region": "SK",
+      "query": "मेरो ड्राइभिङ लाइसेन्सको म्याद सकियो, कसरी नवीकरण गर्ने?",
+      "expected": "Renew driving licence",
+      "expected_url": "https://parivahan.gov.in/en/content/renewal",
+      "rank": 1,
+      "results": [
+        {
+          "en": "Renew driving licence",
+          "url": "https://parivahan.gov.in/en/content/renewal",
+          "score": 0.8514346502286966,
+          "verified": true
+        }
+      ],
+      "keyword_top": null
+    },
+    {
+      "language": "Odia",
+      "region": "OD",
+      "query": "ମୁଁ ଚାଷୀ ଭାବେ ପଞ୍ଜୀକରଣ କରି କୃଷକ ଆଇଡି ପାଇବାକୁ ଚାହୁଁଛି।",
+      "expected": "Odisha Farmer Registry",
+      "expected_url": "https://odfr.agristack.gov.in",
+      "rank": 2,
+      "results": [
+        {
+          "en": "Agri Stack Portal",
+          "url": "https://agristack.gov.in",
+          "score": 0.8996823484921163,
+          "verified": true
+        },
+        {
+          "en": "Odisha Farmer Registry",
+          "url": "https://odfr.agristack.gov.in",
+          "score": 0.8766659880106296,
+          "verified": true
+        },
+        {
+          "en": "Krushak Odisha Portal",
+          "url": "https://krushak.odisha.gov.in",
+          "score": 0.8738674080848998,
+          "verified": true
+        },
+        {
+          "en": "Farmer Connect Portal",
+          "url": "https://farmerconnect.apeda.gov.in",
+          "score": 0.7252367267278713,
+          "verified": true
+        },
+        {
+          "en": "Pradhan Mantri Kisan Sampada Yojana",
+          "url": "https://sampada-mofpi.gov.in",
+          "score": 0.7156986887531396,
+          "verified": true
+        },
+        {
+          "en": "Prime Minister Dhan-Dhaanya Krishi Yojana",
+          "url": "https://pmddky.niti.gov.in",
+          "score": 0.7098467155407933,
+          "verified": true
+        },
+        {
+          "en": "Direct Benefit Transfer Portal for Agriculture Schemes",
+          "url": "https://dbtdacfw.gov.in",
+          "score": 0.7073882501092391,
+          "verified": true
+        }
+      ],
+      "keyword_top": null
+    },
+    {
+      "language": "Punjabi",
+      "region": "PB",
+      "query": "ਮੇਰੇ ਪੀਐੱਫ ਖਾਤੇ ਵਿੱਚ ਕਿੰਨੇ ਪੈਸੇ ਜਮ੍ਹਾਂ ਹਨ?",
+      "expected": "Check PF balance (passbook)",
+      "expected_url": "https://passbook.epfindia.gov.in/MemberPassBook/Login",
+      "rank": 1,
+      "results": [
+        {
+          "en": "Check PF balance (passbook)",
+          "url": "https://passbook.epfindia.gov.in/MemberPassBook/Login",
+          "score": 0.8442936165725353,
+          "verified": true
+        },
+        {
+          "en": "Pension Fund Regulatory and Development Authority (PFRDA)",
+          "url": "https://www.pfrda.org.in",
+          "score": 0.7430238870059137,
+          "verified": true
+        },
+        {
+          "en": "Withdraw or transfer PF",
+          "url": "https://unifiedportal-mem.epfindia.gov.in/memberinterface/",
+          "score": 0.6917912838127614,
+          "verified": true
+        },
+        {
+          "en": "Pensioner Sewa Portal, Punjab",
+          "url": "https://pensionersewa.punjab.gov.in",
+          "score": 0.6682267333111143,
+          "verified": true
+        },
+        {
+          "en": "Post office savings schemes",
+          "url": "https://www.indiapost.gov.in/",
+          "score": 0.6291778423854666,
+          "verified": true
+        }
+      ],
+      "keyword_top": "Change address in Aadhaar"
+    },
+    {
+      "language": "Sanskrit",
+      "region": "DL",
+      "query": "मम रेलयानस्य आरक्षणं निश्चितं वा इति पीएनआर सङ्ख्यया कथं जानामि?",
+      "expected": "Check PNR status (train)",
+      "expected_url": "https://www.indianrail.gov.in/enquiry/PNR/PnrEnquiry.html",
+      "rank": 1,
+      "results": [
+        {
+          "en": "Check PNR status (train)",
+          "url": "https://www.indianrail.gov.in/enquiry/PNR/PnrEnquiry.html",
+          "score": 0.8112376979172949,
+          "verified": true
+        }
+      ],
+      "keyword_top": "Check PNR status (train)"
+    },
+    {
+      "language": "Santali",
+      "region": "JH",
+      "query": "ᱤᱧ ᱫᱚ ᱢᱚᱱᱨᱮᱜᱟ ᱡᱚᱵᱽ ᱠᱟᱨᱰ ᱧᱟᱢ ᱥᱟᱱᱟᱧ ᱠᱟᱱᱟ᱾",
+      "expected": "MGNREGA job card (rural work)",
+      "expected_url": "https://nrega.dord.gov.in/",
+      "rank": 1,
+      "results": [
+        {
+          "en": "MGNREGA job card (rural work)",
+          "url": "https://nrega.dord.gov.in/",
+          "score": 0.8456792542431703,
+          "verified": true
+        },
+        {
+          "en": "e-Shram card for unorganised workers",
+          "url": "https://register.eshram.gov.in/#/user/self",
+          "score": 0.7145241372988229,
+          "verified": true
+        },
+        {
+          "en": "Ayushman card (free health cover)",
+          "url": "https://beneficiary.nha.gov.in/",
+          "score": 0.6910926198544399,
+          "verified": true
+        },
+        {
+          "en": "Soil Health Card (soil testing)",
+          "url": "https://soilhealth.dac.gov.in/",
+          "score": 0.6888841100746177,
+          "verified": true
+        },
+        {
+          "en": "Download Aadhaar",
+          "url": "https://myaadhaar.uidai.gov.in/genricDownloadAadhaar/en",
+          "score": 0.6674057732310499,
+          "verified": true
+        },
+        {
+          "en": "Aadhaar enabled Public Distribution System (AePDS), Jharkhand",
+          "url": "https://smartpds.jharkhand.gov.in",
+          "score": 0.6622009119265619,
+          "verified": true
+        },
+        {
+          "en": "Food, Public Distribution and Consumer affairs Department, Jharkhand",
+          "url": "https://aahar.jharkhand.gov.in",
+          "score": 0.6589865905332817,
+          "verified": false
+        }
+      ],
+      "keyword_top": null
+    },
+    {
+      "language": "Sindhi",
+      "region": "RJ",
+      "query": "مون کي پنهنجي پين ڪارڊ کي آڌار سان ڳنڍڻو آهي.",
+      "expected": "Link PAN with Aadhaar",
+      "expected_url": "https://eportal.incometax.gov.in/iec/foservices/#/pre-login/bl-link-aadhaar",
+      "rank": 2,
+      "results": [
+        {
+          "en": "Get an instant e-PAN",
+          "url": "https://eportal.incometax.gov.in/iec/foservices/#/pre-login/instant-e-pan",
+          "score": 0.6823608526661126,
+          "verified": true
+        },
+        {
+          "en": "Link PAN with Aadhaar",
+          "url": "https://eportal.incometax.gov.in/iec/foservices/#/pre-login/bl-link-aadhaar",
+          "score": 0.6543810378730216,
+          "verified": true
+        },
+        {
+          "en": "Find a PIN code",
+          "url": "https://www.indiapost.gov.in/",
+          "score": 0.6463253694237755,
+          "verified": true
+        }
+      ],
+      "keyword_top": null
+    },
+    {
+      "language": "Tamil",
+      "region": "TN/Chennai",
+      "query": "சென்னையில் என் வீட்டுக்குச் சொத்து வரி செலுத்த வேண்டும்.",
+      "expected": "Pay property tax (Chennai)",
+      "expected_url": "https://chennaicorporation.gov.in/gcc/online-payment/",
+      "rank": 1,
+      "results": [
+        {
+          "en": "Pay property tax (Chennai)",
+          "url": "https://chennaicorporation.gov.in/gcc/online-payment/",
+          "score": 0.842408895669324,
+          "verified": true
+        },
+        {
+          "en": "Salem City Municipal Corporation, Tamil Nadu",
+          "url": "https://www.salemcorporation.gov.in",
+          "score": 0.6776866662989408,
+          "verified": true
+        },
+        {
+          "en": "Pay water bill (Chennai)",
+          "url": "https://bnc.chennaimetrowater.in/",
+          "score": 0.6772092604331791,
+          "verified": true
+        },
+        {
+          "en": "Coimbatore City Municipal Corporation, Tamil Nadu",
+          "url": "https://www.ccmc.gov.in",
+          "score": 0.6731170230410586,
+          "verified": true
+        },
+        {
+          "en": "Tiruchirappalli City Municipal Corporation, Tamil Nadu",
+          "url": "https://www.trichycorporation.gov.in",
+          "score": 0.6673777169358042,
+          "verified": true
+        },
+        {
+          "en": "Pay electricity bill (Tamil Nadu)",
+          "url": "https://www.tnebnet.org/qwp/qpay",
+          "score": 0.6529237556606704,
+          "verified": true
+        },
+        {
+          "en": "Village house ownership card (SVAMITVA)",
+          "url": "https://svamitva.nic.in/",
+          "score": 0.651375582328883,
+          "verified": true
+        }
+      ],
+      "keyword_top": "Pay property tax (Chennai)"
+    },
+    {
+      "language": "Telugu",
+      "region": "AP",
+      "query": "నాకు వ్యవసాయం కోసం విత్తనాలు కావాలి.",
+      "expected": "D-Krishi - Aadhaar Enabled Seed Distribution System of Andhra Pradesh",
+      "expected_url": "https://eseed.ap.gov.in",
+      "rank": 1,
+      "results": [
+        {
+          "en": "D-Krishi - Aadhaar Enabled Seed Distribution System of Andhra Pradesh",
+          "url": "https://eseed.ap.gov.in",
+          "score": 0.8880575062610221,
+          "verified": true
+        },
+        {
+          "en": "Seed Authentication, Traceability and Holistic Inventory (SATHI)",
+          "url": "https://seedtrace.gov.in/ms014",
+          "score": 0.7581876896402322,
+          "verified": false
+        },
+        {
+          "en": "Agri-Exchange",
+          "url": "https://agriexchange.apeda.gov.in",
+          "score": 0.7365088296210893,
+          "verified": false
+        },
+        {
+          "en": "Kisan Sarathi",
+          "url": "https://kisansarathi.in",
+          "score": 0.736098172819935,
+          "verified": true
+        },
+        {
+          "en": "Krishi Katha",
+          "url": "https://krishikatha.da.gov.in/en",
+          "score": 0.7335494937922453,
+          "verified": true
+        },
+        {
+          "en": "Kisan Suvidha",
+          "url": "https://kisansuvidha.gov.in",
+          "score": 0.7306317764794102,
+          "verified": true
+        },
+        {
+          "en": "Krishi Vigyan Kendra Knowledge Network",
+          "url": "https://kvk.icar.gov.in",
+          "score": 0.727437860122361,
+          "verified": false
+        }
+      ],
+      "keyword_top": null
+    },
+    {
+      "language": "Urdu",
+      "region": "TS",
+      "query": "میں اپنے اسپیڈ پوسٹ پارسل کا پتہ کیسے لگاؤں؟",
+      "expected": "Track a parcel or speed post",
+      "expected_url": "https://www.indiapost.gov.in/",
+      "rank": 1,
+      "results": [
+        {
+          "en": "Track a parcel or speed post",
+          "url": "https://www.indiapost.gov.in/",
+          "score": 0.812532776090519,
+          "verified": true
+        }
+      ],
+      "keyword_top": null
+    }
+  ],
+  "summary": {
+    "total": 22,
+    "first": 19,
+    "top3": 22,
+    "shown": 22,
+    "keyword_first": 8
+  }
+}

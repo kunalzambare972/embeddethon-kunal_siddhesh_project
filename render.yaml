@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: embeddathon2
+    branch: main
+    runtime: python
+    plan: free
+    region: singapore
+    buildCommand: pip install -r requirements.txt && python src/restore.py
+    startCommand: python -m src.sahayak.server
+    healthCheckPath: /
+    envVars:
+      - key: HOST
+        value: "0.0.0.0"
+      - key: PREBUILT_ONLY
+        value: "1"
+      - key: OPENBLAS_NUM_THREADS
+        value: "1"
+      - key: OMP_NUM_THREADS
+        value: "1"
+      - key: PARAM_API_URL
+        sync: false
+      - key: PARAM_API_KEY
+        sync: false

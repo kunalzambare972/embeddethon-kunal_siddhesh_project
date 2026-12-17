@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>सरकारी सेवा · Find a government service</title>
+<style>
+  body { margin: 0; background: #f4f5f2; color: #15181e; font-family: "Noto Sans", "Nirmala UI", system-ui, sans-serif; }
+  .page { max-width: 580px; margin: 0 auto; padding: 16px 16px 48px; }
+  /* a station name board: one place, several scripts */
+  header { background: #ffc914; border: 3px solid #15181e; border-radius: 6px; padding: 18px 16px 14px; text-align: center; margin-bottom: 20px; }
+  h1 { margin: 0; font-size: clamp(30px, 9vw, 46px); line-height: 1.25; }
+  header p { margin: 6px 0 0; font-size: 15px; font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="page">
+  <header>
+    <h1 id="title">सरकारी सेवा</h1>
+    <p>सरकारी सेवा · Government services · સરકારી સેવા · அரசுச் சேவை</p>
+  </header>
+  <main id="app"></main>
+</div>
+<script src="/widget.js"></script>
+<script>
+  const post = (path, body) => fetch(path, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) }).then(r => r.json());
+  mountWidget(document.getElementById('app'), (q, region) => post('/api/search', { q, region }), {
+    region: localStorage.getItem('region'),
+    onRegion: region => localStorage.setItem('region', region),
+    lang: localStorage.getItem('lang'),
+    onLang(lang, text, picked) {
+      localStorage.setItem('lang', picked);
+      document.documentElement.lang = lang;
+      document.getElementById('title').textContent = text.title;
+    },
+  });
+</script>
+</body>
+</html>

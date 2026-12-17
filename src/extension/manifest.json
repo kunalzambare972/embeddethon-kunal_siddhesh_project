@@ -1,0 +1,37 @@
+{
+  "manifest_version": 3,
+  "name": "Sarkari Seva Sahayak",
+  "version": "1.1",
+  "description": "Ask in any Indian language and get the right government page.",
+  "host_permissions": [
+    "http://localhost:3000/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://*.gov.in/*",
+        "https://*.nic.in/*",
+        "https://*.irctc.co.in/*",
+        "https://*.mahadiscom.in/*",
+        "https://*.bestundertaking.com/*",
+        "https://*.bsnl.co.in/*",
+        "https://*.licindia.in/*",
+        "https://*.sbi.co.in/*",
+        "https://*.onlinesbi.sbi/*",
+        "https://*.ippbonline.com/*",
+        "https://*.utiitsl.com/*",
+        "https://*.rbi.org.in/*",
+        "https://*.indianoil.in/*",
+        "https://*.ebharatgas.com/*",
+        "https://*.myhpgas.in/*"
+      ],
+      "js": [
+        "widget.js",
+        "content.js"
+      ]
+    }
+  ]
+}
