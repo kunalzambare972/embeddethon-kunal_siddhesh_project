@@ -9,7 +9,7 @@ const HOST = process.env.HOST || '127.0.0.1'; // HOST=0.0.0.0 to open it on a ph
 const FILES = { '/': ['public/index.html', 'text/html'], '/widget.js': ['extension/widget.js', 'text/javascript'] };
 
 async function api({ q, region }) {
-  if (!/^(MH\/Mumbai|[A-Z]{2})?$/.test(region ?? '')) region = '';
+  if (!/^([A-Z]{2}(\/[A-Za-z]+)?|\/Village)?$/.test(region ?? '')) region = '';
   if (typeof q !== 'string' || !q.trim() || q.length > 300) throw new Error('Type a question (up to 300 characters)');
   return search(q.trim(), { region });
 }

@@ -24,16 +24,19 @@ for (const [lang, [missing, pickPlace]] of Object.entries({"en":["This is not in
 
 for (const [lang, text] of Object.entries({"en":"From the government directory (not checked, may open a home page)","hi":"सरकारी डायरेक्टरी से (जाँचे नहीं गए, होम पेज खुल सकता है)","mr":"सरकारी निर्देशिकेतून (तपासलेले नाहीत, मुख्य पान उघडू शकते)","gu":"સરકારી ડિરેક્ટરીમાંથી (ચકાસેલ નથી, હોમ પેજ ખૂલી શકે)","ta":"அரசுக் கோப்பகத்திலிருந்து (சரிபார்க்கப்படவில்லை, முகப்புப் பக்கம் திறக்கலாம்)","te":"ప్రభుత్వ డైరెక్టరీ నుండి (తనిఖీ చేయలేదు, హోమ్ పేజీ తెరవవచ్చు)","kn":"ಸರ್ಕಾರಿ ಡೈರೆಕ್ಟರಿಯಿಂದ (ಪರಿಶೀಲಿಸಿಲ್ಲ, ಮುಖಪುಟ ತೆರೆಯಬಹುದು)","ml":"സർക്കാർ ഡയറക്ടറിയിൽ നിന്ന് (പരിശോധിച്ചിട്ടില്ല, ഹോം പേജ് തുറന്നേക്കാം)","bn":"সরকারি ডিরেক্টরি থেকে (যাচাই করা নয়, হোম পেজ খুলতে পারে)","pa":"ਸਰਕਾਰੀ ਡਾਇਰੈਕਟਰੀ ਤੋਂ (ਜਾਂਚੇ ਨਹੀਂ ਗਏ, ਹੋਮ ਪੇਜ ਖੁੱਲ੍ਹ ਸਕਦਾ ਹੈ)"})) TEXT[lang].directory = text;
 
-const PLACES = { 'MH/Mumbai': 'Mumbai · मुंबई', MH: 'Maharashtra (not Mumbai) · महाराष्ट्र', UP: 'Uttar Pradesh · उत्तर प्रदेश', RJ: 'Rajasthan · राजस्थान', GJ: 'Gujarat · ગુજરાત', KA: 'Karnataka · ಕರ್ನಾಟಕ', TN: 'Tamil Nadu · தமிழ்நாடு', DL: 'Delhi · दिल्ली', AP: 'Andhra Pradesh', AR: 'Arunachal Pradesh', AS: 'Assam', BR: 'Bihar', CG: 'Chhattisgarh', GA: 'Goa', HR: 'Haryana', HP: 'Himachal Pradesh', JH: 'Jharkhand', KL: 'Kerala', MP: 'Madhya Pradesh', MN: 'Manipur', ML: 'Meghalaya', MZ: 'Mizoram', NL: 'Nagaland', OD: 'Odisha', PB: 'Punjab', SK: 'Sikkim', TS: 'Telangana', TR: 'Tripura', UK: 'Uttarakhand', WB: 'West Bengal', AN: 'Andaman and Nicobar Islands', CH: 'Chandigarh', DN: 'Dadra and Nagar Haveli and Daman and Diu', JK: 'Jammu and Kashmir', LA: 'Ladakh', LD: 'Lakshadweep', PY: 'Puducherry' };
+for (const [lang, text] of Object.entries({"en":"I live in a village (gram panchayat)","hi":"मैं गांव में रहता/रहती हूँ (ग्राम पंचायत)","mr":"मी गावात राहतो/राहते (ग्रामपंचायत)","gu":"હું ગામમાં રહું છું (ગ્રામ પંચાયત)","ta":"நான் கிராமத்தில் வசிக்கிறேன்","te":"నేను గ్రామంలో ఉంటాను","kn":"ನಾನು ಹಳ್ಳಿಯಲ್ಲಿ ವಾಸಿಸುತ್ತೇನೆ","ml":"ഞാൻ ഗ്രാമത്തിൽ താമസിക്കുന്നു","bn":"আমি গ্রামে থাকি","pa":"ਮੈਂ ਪਿੰਡ ਵਿੱਚ ਰਹਿੰਦਾ/ਰਹਿੰਦੀ ਹਾਂ"})) TEXT[lang].village = text;
+
+const PLACES = { 'MH/Mumbai': 'Mumbai · मुंबई', 'MH/Pune': 'Pune · पुणे', MH: 'Maharashtra · महाराष्ट्र', UP: 'Uttar Pradesh · उत्तर प्रदेश', 'UP/Lucknow': 'Lucknow · लखनऊ', RJ: 'Rajasthan · राजस्थान', 'RJ/Jaipur': 'Jaipur · जयपुर', GJ: 'Gujarat · ગુજરાત', 'GJ/Ahmedabad': 'Ahmedabad · અમદાવાદ', KA: 'Karnataka · ಕರ್ನಾಟಕ', 'KA/Bengaluru': 'Bengaluru · ಬೆಂಗಳೂರು', TN: 'Tamil Nadu · தமிழ்நாடு', 'TN/Chennai': 'Chennai · சென்னை', DL: 'Delhi · दिल्ली', AP: 'Andhra Pradesh', AR: 'Arunachal Pradesh', AS: 'Assam', BR: 'Bihar', CG: 'Chhattisgarh', GA: 'Goa', HR: 'Haryana', HP: 'Himachal Pradesh', JH: 'Jharkhand', KL: 'Kerala', MP: 'Madhya Pradesh', MN: 'Manipur', ML: 'Meghalaya', MZ: 'Mizoram', NL: 'Nagaland', OD: 'Odisha', PB: 'Punjab', SK: 'Sikkim', TS: 'Telangana', TR: 'Tripura', UK: 'Uttarakhand', WB: 'West Bengal', AN: 'Andaman and Nicobar Islands', CH: 'Chandigarh', DN: 'Dadra and Nagar Haveli and Daman and Diu', JK: 'Jammu and Kashmir', LA: 'Ladakh', LD: 'Lakshadweep', PY: 'Puducherry' };
 
 // State from coordinates, worked out on the device; the coordinates are never sent anywhere.
 // ponytail: nearest city, wrong near borders; the user can correct it in the menu.
-const CITIES = 'MH 18.52 73.86,MH 19.22 72.98,MH 19.03 73.03,MH 20.0 73.79,MH 21.15 79.09,MH 19.88 75.34,MH 16.7 74.24,MH 17.66 75.9,MH 20.93 77.75,MH 19.15 77.3,MH 21.0 75.56,MH 16.99 73.3,GJ 23.02 72.57,GJ 21.17 72.83,GJ 22.3 73.2,GJ 22.3 70.8,GJ 23.25 69.67,GJ 20.37 72.9,KA 12.97 77.59,KA 12.3 76.64,KA 12.91 74.86,KA 15.36 75.12,KA 15.85 74.5,KA 17.33 76.83,TN 13.08 80.27,TN 11.02 76.96,TN 9.93 78.12,TN 10.79 78.7,TN 8.71 77.76,TN 11.66 78.15,UP 26.85 80.95,UP 26.45 80.33,UP 25.32 82.97,UP 27.18 78.01,UP 28.98 77.71,UP 26.76 83.37,UP 25.44 81.85,UP 28.37 79.43,UP 28.54 77.39,UP 28.67 77.45,UP 25.45 78.57,RJ 26.91 75.79,RJ 26.24 73.02,RJ 24.59 73.71,RJ 28.02 73.31,RJ 25.21 75.86,RJ 26.45 74.64,DL 28.61 77.21,DL 28.74 77.07,DL 28.59 77.05,TS 17.39 78.49,TS 17.97 79.59,AP 16.51 80.65,AP 17.69 83.22,AP 13.63 79.42,KL 9.93 76.27,KL 8.52 76.94,KL 11.25 75.78,MP 23.26 77.41,MP 22.72 75.86,MP 23.18 79.95,MP 26.22 78.18,CG 21.25 81.63,GA 15.49 73.83,BR 25.59 85.14,BR 26.12 85.39,JH 23.34 85.31,WB 22.57 88.36,WB 26.73 88.4,OD 20.3 85.82,AS 26.14 91.74,CH 30.73 76.78,PB 31.63 74.87,PB 30.9 75.86,HR 28.46 77.03,HR 28.41 77.32,HR 29.15 75.72,UK 30.32 78.03,HP 31.1 77.17,JK 34.08 74.8,JK 32.73 74.86,LA 34.15 77.58,ML 25.58 91.89,MN 24.82 93.94,MZ 23.73 92.72,NL 25.67 94.11,TR 23.83 91.28,AR 27.08 93.62,SK 27.33 88.61,AN 11.62 92.73,PY 11.94 79.81,LD 10.57 72.64,DN 20.4 72.83'.split(',').map(c => c.split(' '));
+const CITIES = 'MH/Pune 18.52 73.86,MH 19.22 72.98,MH 19.03 73.03,MH 20.0 73.79,MH 21.15 79.09,MH 19.88 75.34,MH 16.7 74.24,MH 17.66 75.9,MH 20.93 77.75,MH 19.15 77.3,MH 21.0 75.56,MH 16.99 73.3,GJ/Ahmedabad 23.02 72.57,GJ 21.17 72.83,GJ 22.3 73.2,GJ 22.3 70.8,GJ 23.25 69.67,GJ 20.37 72.9,KA/Bengaluru 12.97 77.59,KA 12.3 76.64,KA 12.91 74.86,KA 15.36 75.12,KA 15.85 74.5,KA 17.33 76.83,TN/Chennai 13.08 80.27,TN 11.02 76.96,TN 9.93 78.12,TN 10.79 78.7,TN 8.71 77.76,TN 11.66 78.15,UP/Lucknow 26.85 80.95,UP 26.45 80.33,UP 25.32 82.97,UP 27.18 78.01,UP 28.98 77.71,UP 26.76 83.37,UP 25.44 81.85,UP 28.37 79.43,UP 28.54 77.39,UP 28.67 77.45,UP 25.45 78.57,RJ/Jaipur 26.91 75.79,RJ 26.24 73.02,RJ 24.59 73.71,RJ 28.02 73.31,RJ 25.21 75.86,RJ 26.45 74.64,DL 28.61 77.21,DL 28.74 77.07,DL 28.59 77.05,TS 17.39 78.49,TS 17.97 79.59,AP 16.51 80.65,AP 17.69 83.22,AP 13.63 79.42,KL 9.93 76.27,KL 8.52 76.94,KL 11.25 75.78,MP 23.26 77.41,MP 22.72 75.86,MP 23.18 79.95,MP 26.22 78.18,CG 21.25 81.63,GA 15.49 73.83,BR 25.59 85.14,BR 26.12 85.39,JH 23.34 85.31,WB 22.57 88.36,WB 26.73 88.4,OD 20.3 85.82,AS 26.14 91.74,CH 30.73 76.78,PB 31.63 74.87,PB 30.9 75.86,HR 28.46 77.03,HR 28.41 77.32,HR 29.15 75.72,UK 30.32 78.03,HP 31.1 77.17,JK 34.08 74.8,JK 32.73 74.86,LA 34.15 77.58,ML 25.58 91.89,MN 24.82 93.94,MZ 23.73 92.72,NL 25.67 94.11,TR 23.83 91.28,AR 27.08 93.62,SK 27.33 88.61,AN 11.62 92.73,PY 11.94 79.81,LD 10.57 72.64,DN 20.4 72.83'.split(',').map(c => c.split(' '));
 function regionAt(lat, lon) {
   if (lat > 18.89 && lat < 19.27 && lon > 72.75 && lon < 72.965) return 'MH/Mumbai';
   const far = c => Math.hypot(c[1] - lat, (c[2] - lon) * Math.cos(lat * Math.PI / 180));
   const near = CITIES.reduce((a, b) => (far(b) < far(a) ? b : a));
-  return far(near) < 4 ? near[0] : ''; // far from all of them: probably outside India
+  if (far(near) >= 4) return ''; // far from all of them: probably outside India
+  return far(near) < 0.25 ? near[0] : near[0].split('/')[0]; // a city only when you are in it
 }
 
 // Which language was typed? Decided by script and a few common words (plain rules, no model).
@@ -61,6 +64,8 @@ function mountWidget(root, ask, opts = {}) {
     .w .bar { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 8px; margin-bottom: 8px; }
     .w .bar .place { flex: 1; min-width: 0; }
     .w .bar button { padding: 6px 10px; border: 1px solid var(--line); border-radius: 6px; background: #fff; color: var(--blue); cursor: pointer; }
+    .w .village { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; font-size: 14px; cursor: pointer; }
+    .w .village input { flex: none; width: 18px; height: 18px; padding: 0; }
     .w .note { font-size: 13px; color: #a3330b; margin-bottom: 6px; }
     .w .warn { margin-top: 16px; padding: 10px 12px; border-radius: 6px; background: #fff6d6; font-weight: 600; }
     .w select { padding: 6px 8px; border: 1px solid var(--line); border-radius: 6px; background: #fff; }
@@ -86,9 +91,13 @@ function mountWidget(root, ask, opts = {}) {
   select.value = picked;
   select.setAttribute('aria-label', 'Language');
   const place = el('select', { className: 'place' }, ...['', ...Object.keys(PLACES)].map(value => el('option', { value, textContent: PLACES[value] ?? '' })));
-  place.value = PLACES[opts.region] ? opts.region : '';
+  const [savedState, savedPlace] = (opts.region || '').split('/');
+  place.value = savedPlace === 'Village' ? (PLACES[savedState] ? savedState : '') : PLACES[opts.region] ? opts.region : '';
   place.setAttribute('aria-label', 'State');
   const locate = el('button', { type: 'button' });
+  const village = el('input', { type: 'checkbox', checked: savedPlace === 'Village' }), villageText = el('span');
+  // what the server is told: a village user is "UP/Village" (or "/Village" with no state yet)
+  const here = () => village.checked ? place.value.split('/')[0] + '/Village' : place.value;
   const note = el('p', { className: 'note' });
   note.setAttribute('aria-live', 'polite');
   const input = el('input', { maxLength: 300 });
@@ -105,7 +114,7 @@ function mountWidget(root, ask, opts = {}) {
     const title = r.names ? r.names[lang] ?? r.names.en : r.title;
     const sub = r.names && lang !== 'en' ? `${r.names.en} · ${host(r.url)}` : host(r.url);
     const code = r.region ?? r.state;
-    const where = code ? (PLACES[code] ?? code).split(' · ')[0].replace(' (not Mumbai)', '') : '';
+    const where = code ? (PLACES[code] ?? code).split(' · ')[0] : '';
     const meta = el('span', { className: 'meta', textContent: where ? `${sub} · ${where}` : sub });
     if (!big) return link('row', r.url, title, meta);
     return el('div', { className: 'top' }, el('b', { textContent: title }), meta,
@@ -119,6 +128,7 @@ function mountWidget(root, ask, opts = {}) {
     input.setAttribute('aria-label', t.ph);
     go.textContent = t.go;
     locate.textContent = t.useLoc;
+    villageText.textContent = t.village;
     place.options[0].textContent = t.allIndia;
     examples.replaceChildren(...t.eg.map(q => el('button', { type: 'button', textContent: q, onclick: () => { input.value = q; form.requestSubmit(); } })));
     out.replaceChildren();
@@ -144,10 +154,11 @@ function mountWidget(root, ask, opts = {}) {
   function setPlace(region) {
     place.value = region;
     note.textContent = '';
-    opts.onRegion?.(region);
+    opts.onRegion?.(here());
     if (last) form.requestSubmit();
   }
   place.onchange = () => setPlace(place.value);
+  village.onchange = () => setPlace(place.value);
   locate.onclick = () => {
     const fail = () => { note.textContent = TEXT[lang].locFail; };
     if (!navigator.geolocation) return fail();
@@ -165,12 +176,12 @@ function mountWidget(root, ask, opts = {}) {
     const mine = last = { wait: true };
     render();
     let res;
-    try { res = await ask(q, place.value); } catch { res = null; }
+    try { res = await ask(q, here()); } catch { res = null; }
     if (last !== mine) return; // a newer question is running
     last = { res };
     render();
   };
 
-  root.append(style, el('div', { className: 'w' }, el('div', { className: 'bar' }, place, locate, select), note, form, examples, out));
+  root.append(style, el('div', { className: 'w' }, el('div', { className: 'bar' }, place, locate, select), el('label', { className: 'village' }, village, villageText), note, form, examples, out));
   render();
 }

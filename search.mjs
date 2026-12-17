@@ -63,23 +63,37 @@ export function pick(ranked) {
 
 // A state or city named in the question beats the user's own location.
 const NAMED_PLACES = [
-  ['MH/Mumbai', /mumbai|मुंबई|\bBMC\b/i], ['MH', /maharashtra|महाराष्ट्र|\bpune\b|पुणे|nagpur|नागपूर/i],
-  ['UP', /\bUP\b|[Uu]ttar [Pp]radesh|उत्तर प्रदेश|यूपी|lucknow|लखनऊ/], ['RJ', /rajasthan|राजस्थान|jaipur/i],
-  ['GJ', /gujarat|गुजरात|ગુજરાત|ahmedabad/i], ['KA', /karnataka|कर्नाटक|ಕರ್ನಾಟಕ|bengaluru|bangalore/i],
-  ['TN', /tamil ?nadu|तमिलनाडु|தமிழ்நாடு|chennai/i], ['DL', /\bdelhi\b|दिल्ली/i],
+  ['MH/Mumbai', /mumbai|मुंबई|\bBMC\b/i], ['MH/Pune', /\bpune\b|पुणे/i], ['UP/Lucknow', /lucknow|लखनऊ/i], ['RJ/Jaipur', /jaipur|जयपुर/i],
+  ['GJ/Ahmedabad', /ahmedabad|अहमदाबाद|અમદાવાદ/i], ['KA/Bengaluru', /bengaluru|bangalore|बेंगलुरु|ಬೆಂಗಳೂರು/i], ['TN/Chennai', /chennai|चेन्नई|சென்னை/i],
+  ['MH', /maharashtra|महाराष्ट्र|nagpur|नागपूर/i],
+  ['UP', /\bUP\b|[Uu]ttar [Pp]radesh|उत्तर प्रदेश|यूपी/], ['RJ', /rajasthan|राजस्थान/i],
+  ['GJ', /gujarat|गुजरात|ગુજરાત/i], ['KA', /karnataka|कर्नाटक|ಕರ್ನಾಟಕ/i],
+  ['TN', /tamil ?nadu|तमिलनाडु|தமிழ்நாடு/i], ['DL', /\bdelhi\b|दिल्ली/i],
   ['KL', /കേരള|केरल/], ['WB', /পশ্চিমবঙ্গ|kolkata/i], ['PB', /ਪੰਜਾਬ/], ['TS', /తెలంగాణ|hyderabad/i], ['AP', /ఆంధ్ర/], ['BR', /बिहार/], ['MP', /मध्य प्रदेश/],
   ...Object.entries(CODES).map(([name, code]) => [code, new RegExp(`\\b${name}\\b`, 'i')]),
 ];
 
-// Keep services for the user's place. `region` is like "UP" or "MH/Mumbai"; empty means no filtering.
+// A question that says it is about a village
+const VILLAGE = /gram ?panchayat|\bvillage\b|\bgaon\b|\bgaav\b|(^|\s)(गांव|गाँव|गाव|ग्राम)|ગામ|கிராம|గ్రామ|ಗ್ರಾಮ|ഗ്രാമ|গ্রাম|ਪਿੰਡ/i;
+
+// Keep services for the user's place. `region` is a state ("UP"), a city ("UP/Lucknow") or a village ("UP/Village");
+// empty means no filtering. Someone who gave only a state also sees its city and village services.
 function byPlace(all, region) {
-  const fits = c => !c.region || !region || region === c.region || region.startsWith(c.region + '/');
+  const [state, place] = region.split('/');
+  const fits = c => {
+    if (c.village && place && place !== 'Village') return false; // village office, but the user is in a city
+    if (!c.region) return true;
+    const [cState, city] = c.region.split('/');
+    if (state && cState !== state) return false;
+    return !city || !place || city === place;
+  };
   let local = all.filter(fits);
   const best = all[0];
-  // no place known and the answer depends on it: ask for the state
-  if (!region) return { checked: pick(all), local, askPlace: Boolean(best.region) && best.score >= MIN };
+  // no state known and the answer depends on it: ask for the state
+  if (!state) { const shown = pick(local); return { checked: shown, local, askPlace: Boolean(shown[0]?.region) }; }
   if (!fits(best)) {
-    const same = local.find(c => c.kind === best.kind && c.region);
+    const sameKind = local.filter(c => best.kind && c.kind === best.kind && (c.region || c.village));
+    const same = sameKind.find(c => c.region) ?? sameKind[0];
     // the same service for the user's own state takes its place
     if (same) local = [{ ...same, score: best.score }, ...local.filter(c => c !== same)];
     // nothing like it here: say so, another state's website would be the wrong one
@@ -92,11 +106,12 @@ function byPlace(all, region) {
 export async function search(q, { region = '' } = {}) {
   const [qv] = await embed([q], INSTRUCTION);
   const all = rank(catalogue.map((c, i) => ({
-    names: names[i], en: c.en, url: c.url, tip: c.tip, region: c.region, kind: c.kind,
+    names: names[i], en: c.en, url: c.url, tip: c.tip, region: c.region, kind: c.kind, village: c.village,
     // mean of the 3 closest phrasings: one lucky phrase can't win on its own
     score: phrases[i].map(p => dot(qv, vectors.get(p))).sort((a, b) => b - a).slice(0, 3).reduce((a, b) => a + b) / 3,
   })));
-  const place = NAMED_PLACES.find(([, re]) => re.test(q))?.[0] ?? region;
+  let place = NAMED_PLACES.find(([, re]) => re.test(q))?.[0] ?? region;
+  if (VILLAGE.test(q)) place = place.split('/')[0] + '/Village';
   const { checked, local, askPlace, missing } = byPlace(all, place);
   const shown = new Set(checked.map(c => c.url));
   const directory = searchDirectory(qv, place).filter(d => !shown.has(d.url));

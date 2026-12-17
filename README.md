@@ -6,7 +6,7 @@ Government websites are long menus in formal language. Someone who wants to pay 
 
 ## What it does
 
-- **Web app (computer and phone):** matches your question to a hand-picked list of common services (`catalogue.json`): Aadhaar, driving licence, PF, voter ID, GST, income tax, passport, Maharashtra certificates, BMC services and national schemes.
+- **Web app (computer and phone):** matches your question to a hand-picked list of common services (`catalogue.json`): Aadhaar, driving licence, PF, voter ID, GST, income tax, passport, Maharashtra certificates, BMC services, national schemes, and property tax, water and electricity bills for the places below.
 - **Chrome extension:** a floating "Ask" button on government websites that searches the same list.
 
 Under those checked links it also searches **10,345 websites from the Government of India web directory** (igod.gov.in, saved in `data/`), shown separately and marked "not checked", because many of them are home pages.
@@ -15,7 +15,9 @@ For the checked list it answers with one card when one result is clearly ahead, 
 
 Results and screen text appear in the language of the question: English, Hindi, Marathi, Gujarati, Tamil, Telugu, Kannada, Malayalam, Bengali and Punjabi. The language is picked from the script and a few common words, or from the menu. The names are written in advance in `names.json`; no translation model runs.
 
-**Location.** Choose your state, or press "Use my location". Certificates, land records and city services then come from your own state, and the app says so when it has none. A state or city named in the question wins. The state is worked out on your device from the nearest city (it can be wrong near borders), and only the state, never your coordinates, is sent to the server. Checked local services cover Mumbai, Maharashtra, Uttar Pradesh, Rajasthan, Gujarat, Karnataka, Tamil Nadu and Delhi (certificates only); the directory covers all 36 states and union territories. "Use my location" works on `localhost` and HTTPS, not on a phone opening the laptop's IP address; use the menu there.
+**Location.** Choose your state, or press "Use my location". Certificates, land records and bills then come from your own state or city, and the app says so when it has none. If you choose only a state, its city services are shown with the city in the name. A state or city named in the question wins. The state is worked out on your device from the nearest city (it can be wrong near borders), and only the state, never your coordinates, is sent to the server. Checked local services (115 services in all): certificates and land records for Maharashtra, Uttar Pradesh, Rajasthan, Gujarat, Karnataka and Tamil Nadu (certificates only for Delhi); property tax for Mumbai, Pune, Lucknow, Jaipur, Ahmedabad, Bengaluru, Chennai, Delhi and Kerala; water bills for Mumbai, Lucknow, Bengaluru, Chennai, Delhi and Kerala; electricity bills for Maharashtra, Uttar Pradesh, Gujarat, Bengaluru, Tamil Nadu and Kerala. Electricity boards are also listed for Andhra Pradesh, Assam, Bihar, Chhattisgarh, Goa, Haryana, Himachal Pradesh, Jharkhand, Jammu, Meghalaya, Madhya Pradesh (central), Mizoram, Nagaland, Odisha (central), Punjab, Puducherry, Telangana (south), Uttarakhand, West Bengal and north Karnataka. Other places and bills are not covered; the directory covers all 36 states and union territories. "Use my location" works on `localhost` and HTTPS, not on a phone opening the laptop's IP address; use the menu there.
+
+**Villages.** Tick "I live in a village" (or say *gram panchayat*, *gaon* or *village* in the question) and city corporation sites are hidden. House tax then goes to the national SAMARTH Panchayat portal, or the state portal for Tamil Nadu and Karnataka; not every panchayat takes online payment. National village and farmer services (MGNREGA, PM Awas Gramin, crop insurance, soil health card, mandi prices, pensions, Ujjwala gas, Common Service Centres) show everywhere. Village water bills are not covered. The location button cannot tell a village from a town, so the tick is needed.
 
 ## Run it
 
@@ -35,6 +37,8 @@ The first start embeds the service list and saves it in `cache.json`.
 **Extension:** open `chrome://extensions`, turn on Developer mode, choose "Load unpacked" and select the `extension` folder. Keep the server running.
 
 **Phone on the same Wi-Fi:** set `HOST=0.0.0.0` in `.env`, restart, and open `http://<laptop-ip>:3000`.
+
+**All links in one file:** `all-links.csv` (rebuild with `node export.mjs`). The app reads `catalogue.json` and `directory.json`, not the CSV.
 
 ## Every model call
 
