@@ -1,3 +1,5 @@
+![Sarkari Seva Sahayak - multilingual government service search illustrated with a Telugu seed distribution query](extra/sarkari-seva-sahayak.png)
+
 # Sarkari Seva Sahayak
 
 **[Try the live demo](https://embeddathon2.onrender.com/)**
