@@ -1,0 +1,6 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "seva", "runtimeExecutable": "node", "runtimeArgs": ["--env-file=.env", "server.mjs"], "port": 3000 }
+  ]
+}
